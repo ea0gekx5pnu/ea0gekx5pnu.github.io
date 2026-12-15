@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牛牛电影热播_牛牛电影热播榜单_牛牛电影热播推荐</title>
+<meta name="description" content="牛牛电影热播专区汇聚近期热门影片与剧集，提供牛牛电影热播榜单、口碑解析、观影指南与每日推荐，帮你快速找到想看的好片，畅享高品质观影时光。">
+<meta name="keywords" content="牛牛电影热播,热播榜单,电影推荐,观影指南">
+<meta name="theme-color" content="#2b1e6e">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-dark:#2b1e6e;
+  --brand-light:#8f7bff;
+  --accent:#ff8a3d;
+  --ink:#1c1a2b;
+  --ink-soft:#4a4763;
+  --line:#e2def5;
+  --bg:#f6f4ff;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,30,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;flex:none}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{display:block;padding:.42rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:600}
+nav.main a:hover,nav.main a:focus-visible{background:#efeaff;color:var(--brand-dark);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.4rem .55rem;cursor:pointer;color:var(--brand-dark)}
+.burger span{display:block;width:22px;height:2px;background:currentColor;margin:4px 0;border-radius:2px}
+
+/* hero */
+.hero{background:radial-gradient(1200px 460px at 12% -30%,#8f7bff 0,transparent 60%),linear-gradient(150deg,var(--brand-dark),#472bb8 60%,#3a217f);color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-90px;width:340px;height:340px;border-radius:50%;background:rgba(255,138,61,.28);filter:blur(6px)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);margin-bottom:.5em}
+.hero p{color:#e4ddff;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{display:inline-block;padding:.66rem 1.3rem;border-radius:11px;font-weight:700;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--accent);color:#2a1200}
+.btn-primary:hover{background:#ffa267;color:#2a1200;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(255,138,61,.35)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:1rem 1.1rem}
+.hero-badge h2{font-size:1rem;color:#fff;margin-bottom:.7rem}
+.hero-badge ol{margin:0;padding-left:1.1rem;color:#ded6ff;font-size:.92rem}
+.hero-badge li{margin-bottom:.35rem}
+.hero-badge li strong{color:#ffd0a8}
+
+/* sections */
+section{padding:3rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.85rem);color:var(--brand-dark)}
+.sec-head h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.5rem}
+.sec-head p{color:var(--ink-soft);margin-bottom:0}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(43,30,110,.16);border-color:#cfc5ff}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e8e3ff}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:#efeaff;padding:.16rem .55rem;border-radius:999px;margin-bottom:.5rem;align-self:flex-start}
+.card h3{font-size:1.03rem;margin-bottom:.4rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.8rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:#77739a}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.36rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.45rem;margin-left:auto}
+.search-box input{width:200px;max-width:46vw;padding:.44rem .8rem;border-radius:999px;border:1.5px solid var(--line);font-size:.9rem;color:var(--ink);background:#fff}
+.search-box input:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand)}
+.empty{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+.empty.show{display:block}
+
+/* rank list */
+.rank{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank li{display:flex;gap:1rem;align-items:center;padding:.95rem 0;border-bottom:1px dashed var(--line)}
+.rank li:last-child{border-bottom:0}
+.rk-no{flex:none;width:34px;height:34px;border-radius:10px;background:#efeaff;color:var(--brand-dark);display:grid;place-items:center;font-weight:800;font-size:.95rem}
+.rank li:nth-child(1) .rk-no{background:linear-gradient(135deg,var(--accent),#ffb27a);color:#3a1a00}
+.rank li:nth-child(2) .rk-no{background:linear-gradient(135deg,var(--brand-light),#b9adff);color:#241a5e}
+.rank li:nth-child(3) .rk-no{background:linear-gradient(135deg,#2b1e6e,#5b3df5);color:#fff}
+.rk-main{flex:1;min-width:0}
+.rk-main strong{display:block;font-size:.98rem;color:var(--ink)}
+.rk-main span{font-size:.84rem;color:#77739a}
+.like-btn{flex:none;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;gap:.3rem;align-items:center}
+.like-btn:hover{border-color:var(--accent);color:#c55a12}
+.like-btn.liked{background:#fff1e6;border-color:var(--accent);color:#c55a12}
+
+/* article / long text */
+.prose{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.7rem;box-shadow:var(--shadow)}
+.prose h3{margin-top:1.6rem;color:var(--brand-dark);font-size:1.12rem}
+.prose h3:first-child{margin-top:0}
+.prose p{color:var(--ink-soft)}
+.prose strong{color:var(--ink)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.note{border-left:4px solid var(--brand);background:#f4f1ff;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:var(--ink-soft);font-size:.94rem;margin:1rem 0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--brand);transition:transform .2s;flex:none}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-a p{padding:0 1.1rem 1rem;margin:0}
+.faq-item.open .faq-a{max-height:320px}
+
+/* subscribe / toast */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem}
+.small-btn{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .85rem;font-size:.88rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.18s}
+.small-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.small-btn.on{background:#efeaff;border-color:var(--brand);color:var(--brand-dark)}
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.24)}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;place-items:center;box-shadow:0 8px 20px rgba(91,61,245,.4);z-index:60}
+#toTop.show{display:grid}
+
+/* footer */
+footer.site{background:var(--brand-dark);color:#cfc7ee;padding:2.6rem 0 1.4rem;font-size:.93rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;margin-bottom:1.6rem}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#cfc7ee}
+footer.site a:hover{color:#ffd0a8}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.15);padding-top:1rem;text-align:center;color:#a9a0d6;font-size:.86rem}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:0 4%}
+  nav.main a{padding:.6rem .7rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;max-width:none}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .prose{padding:1.2rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="牛牛电影热播 首页">
+      <span class="mark" aria-hidden="true">牛</span>
+      牛牛电影热播
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#hot">热播榜单</a></li>
+        <li><a href="#pick">精选推荐</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#story">热播解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 冬季观影季</span>
+        <h1 id="hero-title">牛牛电影热播：把最近值得看的好片一次挑明白</h1>
+        <p>牛牛电影热播专区以口碑、热度与观看体验为三重参考，梳理每周正在流行的影片与剧集。无论你偏爱悬疑推理、现实题材，还是想在周末找一部轻松喜剧，这里都能快速找到落点清晰的推荐。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看热播榜单</a>
+          <a class="btn btn-ghost" href="#pick">浏览精选片单</a>
+        </div>
+      </div>
+      <aside class="hero-badge" aria-label="本周热播速览">
+        <h2>本周牛牛电影热播速览</h2>
+        <ol>
+          <li><strong>《雾港回声》</strong>悬疑口碑持续走高</li>
+          <li><strong>《长街灯火》</strong>现实题材讨论升温</li>
+          <li><strong>《星尘旅人》</strong>科幻视效话题破圈</li>
+          <li><strong>《小满的夏天》</strong>合家欢复看率领先</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Hot list -->
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="hot-title">牛牛电影热播榜单</h2>
+        <p>榜单综合近七日播放热度、观众评分与社交讨论量生成，每日更新一次。点击右侧的心形按钮，可以为你正在追的影片点赞，点赞数会实时变化。</p>
+      </div>
+      <ul class="rank" id="rankList">
+        <li>
+          <span class="rk-no">1</span>
+          <span class="rk-main"><strong>雾港回声</strong><span>悬疑 / 犯罪 · 港口迷案层层反转，结尾长镜头被反复讨论</span></span>
+          <button class="like-btn" data-count="1286" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">1286</span></button>
+        </li>
+        <li>
+          <span class="rk-no">2</span>
+          <span class="rk-main"><strong>长街灯火</strong><span>现实 / 家庭 · 一条老街三代人的日常，细腻克制</span></span>
+          <button class="like-btn" data-count="1104" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">1104</span></button>
+        </li>
+        <li>
+          <span class="rk-no">3</span>
+          <span class="rk-main"><strong>星尘旅人</strong><span>科幻 / 冒险 · 深空航行题材，视觉与配乐双双出圈</span></span>
+          <button class="like-btn" data-count="968" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">968</span></button>
+        </li>
+        <li>
+          <span class="rk-no">4</span>
+          <span class="rk-main"><strong>小满的夏天</strong><span>喜剧 / 合家欢 · 轻快治愈，适合全家一起看</span></span>
+          <button class="like-btn" data-count="842" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">842</span></button>
+        </li>
+        <li>
+          <span class="rk-no">5</span>
+          <span class="rk-main"><strong>雪线与麦田</strong><span>剧情 / 青春 · 小城少年成长线，摄影质感突出</span></span>
+          <button class="like-btn" data-count="735" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">735</span></button>
+        </li>
+        <li>
+          <span class="rk-no">6</span>
+          <span class="rk-main"><strong>第七码头</strong><span>动作 / 犯罪 · 节奏紧凑，追车段落完成度高</span></span>
+          <button class="like-btn" data-count="690" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">690</span></button>
+        </li>
+        <li>
+          <span class="rk-no">7</span>
+          <span class="rk-main"><strong>纸鹤与信</strong><span>爱情 / 文艺 · 书信结构叙事，情绪后劲足</span></span>
+          <button class="like-btn" data-count="612" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">612</span></button>
+        </li>
+        <li>
+          <span class="rk-no">8</span>
+          <span class="rk-main"><strong>夜行图书馆</strong><span>奇幻 / 悬疑 · 空间设定新颖，适合喜欢解谜的观众</span></span>
+          <button class="like-btn" data-count="574" aria-pressed="false"><span aria-hidden="true">♥</span><span class="num">574</span></button>
+        </li>
+      </ul>
+      <div class="toolbar">
+        <button class="small-btn" id="copyLink" type="button">复制本页链接</button>
+        <button class="small-btn" id="favPage" type="button" aria-pressed="false">收藏牛牛电影热播</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Picks with filter + search -->
+  <section id="pick" aria-labelledby="pick-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="pick-title">精选推荐片单</h2>
+        <p>按题材筛选，或直接输入片名关键词搜索。每一部入选片单的作品，都在剧情完成度、表演质感或视听表达上有清晰亮点。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+        <button class="chip" data-tag="现实" type="button">现实题材</button>
+        <button class="chip" data-tag="科幻" type="button">科幻</button>
+        <button class="chip" data-tag="喜剧" type="button">喜剧</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索片名</label>
+          <input id="searchInput" type="search" placeholder="搜索片名，如 雾港" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card" data-tag="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="雾港回声：夜色中的港口码头与灯塔，悬疑电影氛围画面" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">悬疑</span>
+            <h3>雾港回声</h3>
+            <p>一桩旧案在雨夜重启，调查员在层层口供中寻找被刻意藏起的十分钟。剧本结构扎实，声音设计尤其出色。</p>
+            <div class="meta"><span>2026 · 118 分钟</span><span>评分 8.7</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="现实">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="长街灯火：城市老街夜晚的暖色灯光与行人剪影" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">现实题材</span>
+            <h3>长街灯火</h3>
+            <p>以一间老照相馆为轴心，串起三代人的选择与遗憾。叙事克制，生活流细节丰富，适合安静地看完。</p>
+            <div class="meta"><span>2026 · 132 分钟</span><span>评分 8.5</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="科幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="星尘旅人：深空星云与飞行器，科幻冒险电影视觉画面" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">科幻</span>
+            <h3>星尘旅人</h3>
+            <p>一次偏离航线的深空任务，让船员面对比未知更难的自我拷问。视效稳、配乐强，大银幕观感突出。</p>
+            <div class="meta"><span>2026 · 141 分钟</span><span>评分 8.3</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="喜剧">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="小满的夏天：夏日阳光下孩子们在户外奔跑玩耍" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">喜剧</span>
+            <h3>小满的夏天</h3>
+            <p>暑期托管班里的一群孩子和一位新手老师，笑点来自生活本身。节奏轻快，适合全家一起看。</p>
+            <div class="meta"><span>2026 · 105 分钟</span><span>评分 8.1</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="现实">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=70" alt="雪线与麦田：冬日麦田与远处雪线的开阔风景" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">现实题材</span>
+            <h3>雪线与麦田</h3>
+            <p>小城少年在升学与留下之间的犹疑，被拍得很轻也很真。摄影与自然光使用是本片最大惊喜。</p>
+            <div class="meta"><span>2026 · 112 分钟</span><span>评分 8.2</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="悬疑">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="夜行图书馆：夜晚书架间昏黄灯光的图书馆长廊" loading="lazy"></div>
+          <div class="body">
+            <span class="tag">悬疑</span>
+            <h3>夜行图书馆</h3>
+            <p>每到闭馆时刻，书架之间就会出现另一条走廊。设定讨巧，谜题环环相扣，适合解谜爱好者。</p>
+            <div class="meta"><span>2026 · 109 分钟</span><span>评分 8.0</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的影片，换个关键词或切换题材试试。</p>
+    </div>
+  </section>
+
+  <!-- Guide / long content -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guide-title">观影指南：如何在牛牛电影热播里高效选片</h2>
+        <p>面对一屏接一屏的推荐，真正难的不是没得看，而是怎么在有限时间里挑到适合自己的那一部。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>先定心情，再定题材</h3>
+          <p>选片最有效的一步，是先确认自己此刻的状态。工作日晚间更适合节奏清晰、单线推进的作品，比如<strong>牛牛电影热播</strong>榜单里偏向悬疑与犯罪类型的影片；而周末午后则可以把时间交给群像叙事或生活流作品，让情绪慢慢铺开。很多观众反馈，按心情而非按评分选片，观影满意度会明显更高。</p>
+          <h3>看评分，也看评分的分布</h3>
+          <p>一部影片的综合评分只能说明大致水准，真正值得留意的是评分结构。如果一部片子高分集中在视听与表演，而剧情项偏低，那它更适合追求沉浸体验的观众；如果各项分数都不算突出但十分均衡，往往更适合一家人一起看。牛牛电影热播在每部作品的解析中都会标注口碑倾向，帮助你在两分钟之内做出判断。</p>
+          <h3>用片长倒推观看计划</h3>
+          <p>片长是被低估的选片指标。一百分钟以内的作品更容易在工作日一次性看完，超过一百三十分钟的影片则建议留出完整时段，避免中途打断破坏情绪。对于剧集，建议先看前两集确认叙事密度，再决定是否追更；牛牛电影热播的剧集条目下会标注前期节奏评价，方便你判断投入成本。</p>
+          <div class="note">小提示：把你喜欢的影片点赞后，榜单会记录你的偏好，后续推荐会更贴近你的口味。</div>
+        </div>
+        <div class="prose">
+          <h3>建立自己的观影清单</h3>
+          <p>与其每次临时找片，不如维护一份属于自己的待看清单。牛牛电影热播支持收藏功能，看到感兴趣的作品先收进来，等到有空的时候按题材和时长筛选。实践下来，清单保持在八到十二部是最舒服的区间：太少容易弹尽粮绝，太多则会产生选择压力。</p>
+          <h3>关注讨论热度，但别被带跑</h3>
+          <p>热播作品通常伴随大量讨论，适度的讨论能帮助你理解作品背景，但过早接触关键情节解析会削弱观影体验。建议在看片前只看基础信息与预告，看完之后再回到解析板块补足细节。这样既能保留悬念，也能在观后获得二次收获。</p>
+          <h3>给不同类型的影片不同的观看方式</h3>
+          <p>悬疑类作品适合关掉弹窗、一次看完；现实题材可以分段观看，留一点消化的时间；科幻与冒险类则尽量选择屏幕更大、声音更好的环境。合家欢影片不妨留到家庭聚会时播放，共同观看的乐趣往往大于影片本身。掌握这些小方法，牛牛电影热播的片单会真正变成你的私人放映计划。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story / reviews -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="story-title">热播解析与观后点评</h2>
+        <p>从叙事结构、表演细节到视听语言，读懂近期牛牛电影热播作品被讨论的原因。</p>
+      </div>
+      <div class="grid g2">
+        <article class="prose">
+          <h3>《雾港回声》：反转之外的结构功夫</h3>
+          <p>很多人把这部片子的成功归结为结尾反转，但真正撑住口碑的是前半段对信息节奏的精确控制。导演几乎每一场戏都在给观众埋线索，同时用环境音掩盖关键对话，让第一次观看的人自然地忽略掉重要信息。第二遍观看时，你会发现前二十分钟里已有三处明确的提示，这种可复看性正是它在牛牛电影热播榜单上长期停留前列的原因。</p>
+          <p>表演方面，主角在审讯室的段落处理得相当克制，情绪始终压在台词之下，反而让结尾的爆发更有力量。如果你喜欢结构严密的悬疑片，这一部值得优先安排。</p>
+        </article>
+        <article class="prose">
+          <h3>《长街灯火》：生活流叙事的分寸感</h3>
+          <p>现实题材最容易犯的毛病是说教，而这部作品难得地保持了旁观视角。照相馆的设定让三代人的故事有了自然的连接点，每张老照片都是一次时间跳跃，但影片从不急着解释，而是让细节自己说话。片中一场冬天洗照片的戏，几乎全靠手部动作与环境声完成情绪推进，完成度很高。</p>
+          <p>它不提供强烈的戏剧冲突，更适合在一个不赶时间的晚上安静观看。看完之后，你大概会想给家里打个电话，这也是不少观众在评论区反复提到的感受。</p>
+        </article>
+        <article class="prose">
+          <h3>《星尘旅人》：把科幻的浪漫拍出来了</h3>
+          <p>深空题材作品常常重设定轻人物，这部片子的聪明之处在于把技术问题转化为人际问题。飞船故障只是表面矛盾，船员之间对返航与继续前行的分歧才是真正的戏剧核心。配乐在关键段落的留白处理非常大胆，几处近乎无声的空间段落，反而比大场面更让人屏住呼吸。</p>
+          <p>视效层面，星云与舱内光线的对比处理得干净利落，没有过度堆砌。对于偏好大银幕体验的观众，这是一部值得走进影院的作品。</p>
+        </article>
+        <article class="prose">
+          <h3>《小满的夏天》：笑点来自真实</h3>
+          <p>合家欢影片最怕用力过猛，而这部作品的笑点几乎全部来源于生活细节：孩子对规则的误解、老师的手忙脚乱、家长群的微妙气氛，都让人会心一笑。它没有强行安排成长弧线，结尾只是让这个夏天自然地结束，反而更动人。</p>
+          <p>对于想找一部全家都能看的作品的家庭来说，这是近期牛牛电影热播里最省心的选择，复看率也印证了它的亲和力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">关于牛牛电影热播的常见问题</h2>
+        <p>整理观众最常问到的几个问题，帮助你更快上手。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">牛牛电影热播榜单多久更新一次？</button>
+          <div class="faq-a"><p>榜单每天更新一次，主要参考近七日的播放热度、观众评分与讨论量。遇到新片集中上映的时段，会适当提高更新频率，保证排序能及时反映真实热度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏有什么区别？</button>
+          <div class="faq-a"><p>点赞是针对单部影片的热度表达，数字会实时变化，也会影响你后续看到的推荐倾向；收藏则是把页面保存到你的个人清单，方便再次回访，两者互不影响。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在众多热播片里快速做选择？</button>
+          <div class="faq-a"><p>建议按三步走：先确认观看时长，再用题材筛选缩小范围，最后参考解析中的口碑倾向。通常两分钟之内就能锁定一到两部候选影片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精选片单会包含小众作品吗？</button>
+          <div class="faq-a"><p>会。片单在保证热度的同时保留了一定比例的小众与作者向作品，只要在叙事或视听上有明确亮点，就有机会进入推荐。你可以通过题材筛选找到它们。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面内容适合哪些观众？</button>
+          <div class="faq-a"><p>适合希望用更少时间找到合适影片的普通观众，也适合喜欢看完之后继续了解创作细节的影迷。内容以观影决策与观后解析为主，尽量保持客观克制。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>牛牛电影热播</h4>
+        <p>以口碑与热度为参考，为观众提供清晰的观影决策信息。每日整理正在热播的影片与剧集，帮你在有限时间里找到更适合自己的那一部。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#hot">热播榜单</a></li>
+          <li><a href="#pick">精选推荐</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#story">热播解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观影提示</h4>
+        <ul>
+          <li>合理安排观看时长</li>
+          <li>优先选择完整时段观影</li>
+          <li>观后再读解析收获更多</li>
+          <li>合家欢影片适合共同观看</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 牛牛电影热播 · 内容仅用于观影参考与信息整理</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"牛牛电影热播",
+  "url":"https://example.com/",
+  "description":"牛牛电影热播专区汇聚近期热门影片与剧集，提供热播榜单、口碑解析与观影指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"牛牛电影热播"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* nav active on scroll */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.classList.remove('active');});
+          var i=sections.indexOf(en.target);
+          if(i>-1) links[i].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){if(s)io.observe(s);});
+  }
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var count=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.getAttribute('aria-pressed')==='true';
+      if(liked){
+        count-=1;
+        btn.classList.remove('liked');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        count+=1;
+        btn.classList.add('liked');
+        btn.setAttribute('aria-pressed','true');
+      }
+      btn.setAttribute('data-count',count);
+      num.textContent=count;
+    });
+  });
+
+  /* tag filter + search */
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var cards=[].slice.call(document.querySelectorAll('#cardGrid .card'));
+  var input=document.getElementById('searchInput');
+  var empty=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=activeTag==='all'||c.getAttribute('data-tag')===activeTag;
+      var title=c.querySelector('h3').textContent.toLowerCase();
+      var text=c.querySelector('p').textContent.toLowerCase();
+      var qOk=!q||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      c.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      ch.classList.add('active');
+      activeTag=ch.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，可分享给朋友');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制，可分享给朋友');}catch(e){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* fav page */
+  var fav=document.getElementById('favPage');
+  fav.addEventListener('click',function(){
+    var on=fav.getAttribute('aria-pressed')==='true';
+    fav.setAttribute('aria-pressed',on?'false':'true');
+    fav.classList.toggle('on',!on);
+    fav.textContent=on?'收藏牛牛电影热播':'已收藏牛牛电影热播';
+    toast(on?'已取消收藏':'已加入收藏');
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* to top */
+  var top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    top.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  top.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

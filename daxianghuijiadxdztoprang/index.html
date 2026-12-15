@@ -1,0 +1,751 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象回家dxdztop_大象回家品牌官网_归家生活方式指南</title>
+<meta name="description" content="大象回家dxdztop品牌官网，专注归家生活方式与温暖居所体验，提供居家灵感、归家故事、社区活动与会员服务，让每一次回家都踏实安心。">
+<meta name="keywords" content="大象回家dxdztop,大象回家,归家生活方式,温暖居所,居家灵感,社区活动">
+<link rel="canonical" href="https://www.dxdztop.example.com/">
+<meta property="og:title" content="大象回家dxdztop_大象回家品牌官网_归家生活方式指南">
+<meta property="og:description" content="大象回家dxdztop品牌官网，专注归家生活方式与温暖居所体验，让每一次回家都踏实安心。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-deep:#14504d;
+  --brand-light:#4fa39c;
+  --accent:#e08a3c;
+  --accent-soft:#f6e2cc;
+  --ink:#1d2b2a;
+  --ink-soft:#465957;
+  --line:#d8e3e1;
+  --bg:#f4f9f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,80,77,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* 顶部公告 */
+.topbar{background:var(--brand-deep);color:#d9eeea;font-size:.82rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em}
+
+/* 导航 */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.03em}
+.logo .mark{width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-light));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800}
+nav.main ul{display:flex;gap:1.4rem;align-items:center}
+nav.main a{font-size:.94rem;color:var(--ink-soft);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand-deep);border-color:var(--accent);outline:none}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;border-radius:999px;padding:.6rem 1.3rem;transition:.22s;text-align:center}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);outline:none}
+.btn-ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand-light)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#e3f1ef;border-color:var(--brand)}
+.menu-toggle{display:none;background:none;border:0;cursor:pointer;padding:.4rem;font-size:1.4rem;color:var(--brand-deep);line-height:1}
+
+/* Hero */
+.hero{position:relative;padding:4.2rem 0 3.6rem;background:
+  radial-gradient(circle at 88% 12%,rgba(79,163,156,.20),transparent 55%),
+  radial-gradient(circle at 8% 82%,rgba(224,138,60,.16),transparent 48%),
+  linear-gradient(180deg,#eef7f5,#f4f9f8)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.hero-tag{display:inline-block;background:var(--accent-soft);color:#8a4b12;font-size:.8rem;font-weight:600;padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;letter-spacing:.05em}
+.hero h1{font-size:clamp(1.85rem,4vw,3rem);line-height:1.28;letter-spacing:.01em;color:var(--brand-deep);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap;margin-bottom:2rem}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.3rem}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.float-card{position:absolute;bottom:-1.4rem;left:-1rem;background:#fff;border-radius:14px;padding:.85rem 1.1rem;box-shadow:var(--shadow);font-size:.84rem;color:var(--ink-soft);border-left:4px solid var(--accent)}
+.float-card b{color:var(--brand-deep);font-size:.95rem}
+
+/* 通用 section */
+section.block{padding:4rem 0}
+section.block.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:44rem;margin-bottom:2.4rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-deep);line-height:1.35;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.7rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.7rem;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .icon{width:46px;height:46px;border-radius:12px;background:#e3f1ef;color:var(--brand);display:grid;place-items:center;font-size:1.25rem;margin-bottom:1rem}
+.card h3{font-size:1.08rem;color:var(--brand-deep);margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+
+/* 故事图文 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.story img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.story h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand-deep);margin-bottom:.9rem;line-height:1.4}
+.story p{color:var(--ink-soft);margin-bottom:1rem;font-size:.96rem}
+.story .quote{border-left:3px solid var(--accent);padding-left:1rem;color:var(--brand-deep);font-weight:600;background:#fbf6ef;border-radius:0 10px 10px 0;padding:.9rem 1rem}
+
+/* 筛选标签 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.chip{background:#fff;border:1.5px solid var(--line);color:var(--ink-soft);border-radius:999px;padding:.42rem 1.05rem;font-size:.87rem;cursor:pointer;transition:.2s;font-family:inherit}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(31,111,107,.25)}
+
+/* 文章列表 */
+.post-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.post .tagline{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:.4rem}
+.post h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.45rem;line-height:1.45}
+.post p{font-size:.87rem;color:var(--ink-soft);flex:1;margin-bottom:.9rem}
+.post-actions{display:flex;align-items:center;gap:.9rem;font-size:.82rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.75rem}
+.like-btn,.fav-btn{background:none;border:0;cursor:pointer;font:inherit;font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;padding:.15rem .3rem;border-radius:6px;transition:.18s}
+.like-btn:hover,.fav-btn:hover,.like-btn:focus-visible,.fav-btn:focus-visible{color:var(--brand);background:#eef7f5;outline:none}
+.like-btn.active{color:var(--accent);font-weight:700}
+.fav-btn.active{color:var(--brand-deep);font-weight:700}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 数据带 */
+.band{background:linear-gradient(120deg,var(--brand-deep),var(--brand));color:#eaf6f4;padding:3.2rem 0}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6rem;text-align:center}
+.band b{display:block;font-size:2rem;color:#fff;line-height:1.2;margin-bottom:.2rem}
+.band span{font-size:.88rem;opacity:.88}
+
+/* 会员/服务 */
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.service{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;transition:.22s}
+.service:hover{border-color:var(--brand-light);box-shadow:var(--shadow)}
+.service .num{font-weight:800;color:var(--brand-light);font-size:1.2rem;min-width:2rem}
+.service h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.3rem}
+.service p{font-size:.88rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;cursor:pointer;font:inherit;font-size:.98rem;font-weight:600;color:var(--brand-deep);padding:1rem 1.2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.18s}
+.faq-q:hover{background:#f0f8f6}
+.faq-q:focus-visible{outline:2px solid var(--brand-light);outline-offset:-2px}
+.faq-q .caret{transition:transform .25s;color:var(--brand-light);font-size:.9rem}
+.faq-q[aria-expanded="true"] .caret{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.9rem}
+.faq-a .inner{padding:0 1.2rem 1.1rem}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;max-width:32rem;margin-bottom:1.6rem}
+.search-box input{flex:1;font:inherit;font-size:.92rem;padding:.62rem 1rem;border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+.search-box input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(79,163,156,.18)}
+.search-note{font-size:.82rem;color:var(--ink-soft);margin-bottom:1rem;display:none}
+.search-note.show{display:block}
+
+/* 页脚 */
+footer.site{background:#123f3c;color:#c8dfdb;padding:3.2rem 0 1.6rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+footer.site a{color:#c8dfdb}
+footer.site a:hover{color:var(--accent-soft)}
+footer.site li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9dc0bb}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:99}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+#backTop{position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .post-list{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr);row-gap:2rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .story{grid-template-columns:1fr;gap:1.8rem}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(20,80,77,.10);display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;align-items:stretch;gap:0;padding:.6rem 1rem 1rem}
+  nav.main a{display:block;padding:.75rem .4rem;border-bottom:1px solid var(--line);font-size:.98rem}
+  .nav-wrap{position:relative}
+  header .btn-primary{display:none}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{gap:1.4rem}
+  .grid-3,.post-list,.grid-2,.service-grid{grid-template-columns:1fr}
+  .band-grid{grid-template-columns:1fr 1fr}
+  .band b{font-size:1.6rem}
+  section.block{padding:2.8rem 0}
+  .float-card{position:static;margin-top:1rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div class="topbar">大象回家dxdztop · 每一次归家，都是一次温柔的抵达</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="大象回家dxdztop 首页">
+      <span class="mark" aria-hidden="true">象</span>
+      <span>大象回家dxdztop</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#inspire">归家灵感</a></li>
+        <li><a href="#stories">归家故事</a></li>
+        <li><a href="#service">会员服务</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="#contact">加入归家计划</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">归家生活方式 · 温暖居所 · 社区陪伴</span>
+        <h1>大象回家dxdztop：让每一次归家，都走得踏实而温暖</h1>
+        <p class="lead">大象回家dxdztop 是一个围绕“归家”展开的生活方式品牌，我们相信家的意义不只在四壁之间，更在推门那一刻被接住的心。从居家布置到社区往来，从一顿热饭到一盏留给晚归者的灯，我们陪你把寻常日子过成值得回味的日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#inspire">看看归家灵感</a>
+          <a class="btn btn-ghost" href="#stories">读归家故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 年</b><span>陪伴社区家庭</span></div>
+          <div><b>86 座</b><span>城市归家站点</span></div>
+          <div><b>2400+</b><span>篇归家灵感记录</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1000&q=80" alt="大象回家dxdztop 温暖客厅场景，傍晚灯光下的沙发与归家氛围" loading="eager" width="1000" height="800">
+        <div class="float-card"><b>今晚的归家提示</b><br>留一盏小灯，给还没到家的人。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="about">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Philosophy</span>
+        <h2>大象回家dxdztop 坚持的三件事</h2>
+        <p>“回家”是一个动作，也是一种能力。大象回家dxdztop 把这份能力拆解成可以练习的日常：慢一点、暖一点、近一点。我们不追求把家装修成样板间，只看重它是否真正接住了生活。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌂</div>
+          <h3>把归家当作仪式</h3>
+          <p>进门换鞋、挂好外套、给水壶添水，这些微小动作构成归家的节奏。大象回家dxdztop 记录并分享这些仪式，让每次推门都有落点，也让忙碌的心有处安放。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☕</div>
+          <h3>让居所先暖起来</h3>
+          <p>温度、气味、光线与声音，是居所最先递出的问候。我们围绕这些细节提供布置建议与季节清单，让家在任何天气里都留得住人，也留得住谈话。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>把邻里当成家人</h3>
+          <p>大象回家dxdztop 在社区组织共餐、旧物交换与夜归结伴活动，让门口那声招呼有来有往，让“回家”不只回到自己家，也回到一个有温度的圈子里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="inspire">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Inspiration</span>
+        <h2>归家灵感库：从玄关到厨房的日常提案</h2>
+        <p>按场景挑选你需要的建议。点选标签筛选，输入关键词可快速定位与你家情况相近的内容，全部为前端实时过滤。</p>
+      </div>
+      <div class="filters" role="group" aria-label="归家灵感标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="玄关" aria-pressed="false">玄关</button>
+        <button class="chip" data-filter="厨房" aria-pressed="false">厨房</button>
+        <button class="chip" data-filter="客厅" aria-pressed="false">客厅</button>
+        <button class="chip" data-filter="卧室" aria-pressed="false">卧室</button>
+        <button class="chip" data-filter="社区" aria-pressed="false">社区</button>
+      </div>
+      <div class="search-box">
+        <label class="skip" for="searchInput">搜索归家灵感</label>
+        <input id="searchInput" type="search" placeholder="搜索：灯光、收纳、共餐、夜归……" autocomplete="off">
+        <button class="btn btn-ghost" type="button" id="searchBtn">查找</button>
+      </div>
+      <p class="search-note" id="searchNote" role="status" aria-live="polite"></p>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-cat="玄关" data-text="玄关 归家 仪式 灯光 收纳">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=80" alt="大象回家dxdztop 玄关布置灵感，木色鞋柜与归家小灯" loading="lazy" width="700" height="440">
+          <div class="post-body">
+            <p class="tagline">玄关 · 归家第一米</p>
+            <h3>归家第一米：玄关要接得住手里的一切</h3>
+            <p>钥匙、快递、雨伞、外套，进门那一刻手里往往满满当当。把玄关台面抬高十厘米，留出一个空盘和一只挂钩，归家动作就能一气呵成。</p>
+            <div class="post-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="归家第一米：玄关要接得住手里的一切">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="厨房" data-text="厨房 共餐 热饭 汤 晚餐">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=80" alt="大象回家dxdztop 厨房共餐灵感，灶台上一锅热汤与暖色灯光" loading="lazy" width="700" height="440">
+          <div class="post-body">
+            <p class="tagline">厨房 · 一顿热饭</p>
+            <h3>一锅汤的守候：回家最省力的温柔</h3>
+            <p>不必复杂。萝卜、玉米、几块排骨，小火慢炖两小时，晚归的人推门便闻到香气。厨房的灯尽量选暖白，锅里留的饭比任何问候都直接。</p>
+            <div class="post-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">203</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="一锅汤的守候：回家最省力的温柔">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="客厅" data-text="客厅 灯光 交谈 沙发 夜晚">
+          <img src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?auto=format&fit=crop&w=700&q=80" alt="大象回家dxdztop 客厅夜晚灯光布置，沙发旁的落地灯营造归家氛围" loading="lazy" width="700" height="440">
+          <div class="post-body">
+            <p class="tagline">客厅 · 灯与谈话</p>
+            <h3>三段光：让客厅在夜里慢慢安静下来</h3>
+            <p>顶灯关掉，留一盏落地灯、一盏台灯、一盏角落小灯。光线分层之后，人自然愿意坐下来多说两句。归家的谈话，往往发生在最不亮的地方。</p>
+            <div class="post-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">176</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="三段光：让客厅在夜里慢慢安静下来">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="卧室" data-text="卧室 睡眠 收纳 安静 归家">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=80" alt="大象回家dxdztop 卧室安静布置，浅色床品与柔和窗帘" loading="lazy" width="700" height="440">
+          <div class="post-body">
+            <p class="tagline">卧室 · 收尾</p>
+            <h3>睡前十分钟：把一天妥帖地收好</h3>
+            <p>把明天要穿的衣服挂好，手机放到够不到的地方，给房间留一条通风的缝。归家的最后一步不是躺下，而是确认明天还可以从容地出门。</p>
+            <div class="post-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">94</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="睡前十分钟：把一天妥帖地收好">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="社区" data-text="社区 邻里 共餐 夜归 结伴">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="大象回家dxdztop 社区邻里共餐活动，长桌与围坐交谈的居民" loading="lazy" width="700" height="440">
+          <div class="post-body">
+            <p class="tagline">社区 · 邻里之间</p>
+            <h3>楼道里的共餐桌：把邻居变成熟人</h3>
+            <p>每月一次的长桌共餐，每家带一道菜，孩子负责摆椅子。大象回家dxdztop 提供桌布与餐具，剩下的交给愿意坐下来的人，陌生人很快就有名字。</p>
+            <div class="post-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">241</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="楼道里的共餐桌：把邻居变成熟人">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="社区" data-text="社区 夜归 结伴 安全 路线">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=700&q=80" alt="大象回家dxdztop 夜归结伴路线示意，夜晚街区路灯与小径" loading="lazy" width="700" height="440">
+          <div class="post-body">
+            <p class="tagline">社区 · 夜归安全</p>
+            <h3>夜归结伴：让最后一公里有人同行</h3>
+            <p>地铁口到小区门口的那段路，是最需要被照看的一公里。我们在站点设置夜归集合点，同路的人可以结伴而行，志愿者会在群里同步到家的消息。</p>
+            <div class="post-actions">
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">157</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="copy-btn" type="button" data-title="夜归结伴：让最后一公里有人同行">⧉ 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的归家灵感，换个关键词试试，例如“灯光”“共餐”“夜归”。</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="stories">
+    <div class="container">
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80" alt="大象回家dxdztop 归家故事场景，柔和窗光下的阅读角落与绿植" loading="lazy" width="900" height="675">
+        <div>
+          <span class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem">Homecoming Stories</span>
+          <h2>归家故事：那些被灯光留住的人</h2>
+          <p>大象回家dxdztop 在十二年间收集了两千多份归家记录。有人在搬进新家的第一晚煮了一碗面，有人在失业的冬天靠邻居的一锅汤撑了过来，也有人只是把玄关的灯换成暖色，就觉得日子忽然有了盼头。</p>
+          <p>这些故事并不轰轰烈烈，却都指向同一件事：家不是展示给别人看的地方，而是自己被允许疲惫的地方。我们把它们整理成栏目，按月更新，也欢迎你把属于自己的归家片刻写下来。</p>
+          <blockquote class="quote">“那天我加班到十一点，走到楼下看见厨房还亮着周，就知道有人留了饭。那一刻我才明白，大象回家dxdztop 说的归家，是被惦记。”——来自杭州的读者来信</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="归家数据概览">
+    <div class="container band-grid">
+      <div><b>12 年</b><span>品牌陪伴时间</span></div>
+      <div><b>86 座</b><span>城市归家站点</span></div>
+      <div><b>3.6 万</b><span>参与归家计划家庭</span></div>
+      <div><b>2400+</b><span>公开归家故事</span></div>
+    </div>
+  </section>
+
+  <section class="block" id="service">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Member Service</span>
+        <h2>归家计划：可以参与的四类服务</h2>
+        <p>大象回家dxdztop 的会员不是消费等级，而是一份愿意把日子过细的心意。加入之后，你可以从下面四类服务里自由挑选需要的部分。</p>
+      </div>
+      <div class="service-grid">
+        <div class="service">
+          <span class="num">01</span>
+          <div>
+            <h3>季节归家清单</h3>
+            <p>按春、夏、秋、冬推送居所调整建议，从通风、除湿到换季收纳，每季度一份可执行的轻量清单，不必一次做完。</p>
+          </div>
+        </div>
+        <div class="service">
+          <span class="num">02</span>
+          <div>
+            <h3>邻里共餐日</h3>
+            <p>每月固定一场社区共餐，会员可带家人参加。我们提供场地与餐具，菜品由参与者分享，餐后一起收拾，慢慢熟起来。</p>
+          </div>
+        </div>
+        <div class="service">
+          <span class="num">03</span>
+          <div>
+            <h3>夜归结伴站</h3>
+            <p>在 86 座城市的站点设立夜归集合点与同行群，晚归的会员可以发布路线，与同路者结伴步行，志愿者同步平安消息。</p>
+          </div>
+        </div>
+        <div class="service">
+          <span class="num">04</span>
+          <div>
+            <h3>归家故事投稿</h3>
+            <p>把属于你的归家片刻写成 300 字以内的文字，经编辑整理后在官方栏目发布，并有机会被收录进年度归家故事集。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于大象回家dxdztop 的常见问答</h2>
+        <p>点击问题展开答案。若仍有疑问，可通过页面底部的联系方式与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大象回家dxdztop 到底是什么？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">大象回家dxdztop 是一个以“归家”为核心的生活方式品牌，提供归家灵感内容、社区共餐活动、夜归结伴服务与故事征集栏目，帮助人们把居所与日常关系照料得更妥帖。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">加入归家计划需要付费吗？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">基础内容与公开活动永久免费。部分线下共餐与主题工作坊会收取场地与物料成本，报名页会提前标注费用，不设隐形收费。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夜归结伴站如何保障安全？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">站点由本地志愿者协作维护，结伴信息仅在群内同步，不对外公开个人路线。建议优先选择照明良好、人流稳定的路线，并与家人共享预计到家时间。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我可以向大象回家dxdztop 投稿吗？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">可以。投稿入口全年开放，篇幅建议 300 至 800 字，附一张与内容相关的照片更佳。编辑会在七个工作日内回复是否采用，并保留作者署名。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容会更新吗？多久一次？<span class="caret" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><div class="inner">归家灵感库每周更新两至三篇，季节清单按季度发布，归家故事栏目每月集中更新一次，社区活动信息以各地站点公告为准。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">Contact</span>
+        <h2>和我们一起，把归家这件事做久一点</h2>
+        <p>无论你是想加入归家计划、报名邻里共餐，还是想投递一段归家故事，都可以从这里开始。我们更愿意先听你说说，你心里理想的那次归家是什么样。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>参与方式</h3>
+          <p>发送邮件至 hello@dxdztop.example.com，标题注明“归家计划 / 共餐报名 / 故事投稿”，正文简述你的城市与想法，我们会尽快回复。</p>
+          <p style="margin-top:.8rem">线下站点：全国 86 座城市社区服务点，具体地址可在回复邮件中查询。</p>
+        </div>
+        <div class="card">
+          <h3>愿意被记住的细节</h3>
+          <p>如果只能做一件事，请把家里的灯换成暖色，并把玄关的台面留出空位。大象回家dxdztop 始终相信，归家不是回到某个地址，而是回到一个愿意为你留位置的地方。</p>
+          <div class="hero-actions" style="margin-top:1.1rem;margin-bottom:0">
+            <button class="btn btn-primary" type="button" id="joinBtn">加入归家计划</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>大象回家dxdztop</h4>
+        <p>以归家为核心的生活方式品牌，记录居所的温度，也记录人与人之间的照看。让每一次回家，都有接住你的地方。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#inspire">归家灵感</a></li>
+          <li><a href="#stories">归家故事</a></li>
+          <li><a href="#service">会员服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">共餐报名</a></li>
+          <li><a href="#contact">故事投稿</a></li>
+          <li><a href="#contact">夜归结伴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@dxdztop.example.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>站点：全国 86 座城市社区服务点</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大象回家dxdztop · 归家生活方式品牌官网</span>
+      <span>内容仅为品牌展示与文化分享</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "大象回家dxdztop",
+  "url": "https://www.dxdztop.example.com/",
+  "description": "大象回家dxdztop 是以归家为核心的生活方式品牌，提供归家灵感、社区共餐、夜归结伴与归家故事栏目。",
+  "foundingDate": "2014",
+  "email": "hello@dxdztop.example.com",
+  "areaServed": "中国",
+  "slogan": "每一次归家，都是一次温柔的抵达"
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var searchInput = document.getElementById('searchInput');
+  var searchNote = document.getElementById('searchNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var text = (p.getAttribute('data-text') || '') + ' ' + p.textContent.toLowerCase();
+      var catOk = (activeFilter === 'all' || cat === activeFilter);
+      var qOk = (!q || text.indexOf(q) !== -1);
+      var show = catOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    if(q){
+      searchNote.classList.add('show');
+      searchNote.textContent = '共找到 ' + visible + ' 条与“' + searchInput.value.trim() + '”相关的归家灵感。';
+    } else {
+      searchNote.classList.remove('show');
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+    });
+  }
+  var searchBtn = document.getElementById('searchBtn');
+  if(searchBtn){ searchBtn.addEventListener('click', applyFilter); }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10) || 0;
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      span.textContent = active ? n + 1 : Math.max(0, n - 1);
+      btn.firstChild.nodeValue = active ? '♥ ' : '♡ ';
+      showToast(active ? '已为这篇归家灵感点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入你的归家收藏' : '已从收藏中移除');
+    });
+  });
+
+  /* 复制链接 */
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || document.title;
+      var text = title + ' | ' + location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制，可分享给同路人');
+        }).catch(function(){
+          fallbackCopy(text);
+          showToast('链接已复制，可分享给同路人');
+        });
+      } else {
+        fallbackCopy(text);
+        showToast('链接已复制，可分享给同路人');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 加入 / 分享 */
+  var joinBtn = document.getElementById('joinBtn');
+  if(joinBtn){
+    joinBtn.addEventListener('click', function(){
+      showToast('已记录你的加入意向，欢迎成为归家计划的一员');
+    });
+  }
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var text = '大象回家dxdztop：让每一次归家，都走得踏实而温暖';
+      if(navigator.share){
+        navigator.share({ title: document.title, text: text, url: location.href }).catch(function(){});
+      } else {
+        fallbackCopy(text + ' ' + location.href);
+        showToast('分享文案与链接已复制');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive: true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>

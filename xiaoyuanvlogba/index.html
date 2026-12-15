@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远vlog_日常城市生活记录_旅行美食短视频</title>
+<meta name="description" content="小远vlog专注城市日常与短途旅行影像记录，分享美食探店、街巷漫游与生活好物，提供真实拍摄经验、设备建议和选题灵感。">
+<meta name="keywords" content="小远vlog,日常vlog,城市生活记录,旅行短视频,美食探店,短视频拍摄">
+<meta name="author" content="小远vlog">
+<link rel="canonical" href="https://www.xiaoyuanvlog.cn/">
+<meta property="og:title" content="小远vlog_日常城市生活记录_旅行美食短视频">
+<meta property="og:description" content="小远vlog专注城市日常与短途旅行影像记录，分享美食探店、街巷漫游与生活好物，提供真实拍摄经验、设备建议和选题灵感。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#18202c;
+  --ink-soft:#435062;
+  --base:#f3f7fb;
+  --card:#ffffff;
+  --line:#d9e2ec;
+  --brand:#0e6b8f;
+  --brand-deep:#0a516d;
+  --accent:#e8763a;
+  --accent-soft:#fdf0e7;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(14,50,80,.08);
+  --shadow-lg:0 18px 46px rgba(14,50,80,.16);
+  --maxw:1180px;
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--base);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px var(--accent-soft)}
+.logo em{font-style:normal;color:var(--brand)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.55rem .9rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;align-items:center;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--ink-soft);
+  transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:#e8f2f7;color:var(--brand-deep);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.search-wrap{margin-left:auto;position:relative;display:flex;gap:.4rem}
+.search-wrap input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem .95rem;font-size:.9rem;min-width:11rem;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,107,143,.15)}
+.search-wrap button{
+  background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.5rem 1rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.search-wrap button:hover{filter:brightness(.94)}
+.search-hint{
+  position:absolute;top:110%;right:0;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:.6rem .85rem;font-size:.82rem;
+  color:var(--ink-soft);display:none;width:min(320px,80vw);z-index:20;
+}
+.search-hint.show{display:block}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0a516d 0%,#0e6b8f 55%,#1b8ba8 100%);
+  color:#eaf5fa;padding:clamp(2.4rem,6vw,5rem) 0;
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,118,58,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 small{display:block;font-size:clamp(.95rem,2vw,1.15rem);font-weight:500;color:#bfe3f0;margin-top:.8rem;letter-spacing:.6px}
+.hero p{color:#d6ecf5;font-size:1.02rem;margin:0 0 1.6rem;max-width:40rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#d5682c;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf5fa;border-color:rgba(234,245,250,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.84rem;color:#c9e6f1;margin-top:.6rem}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .7rem;line-height:1.32;
+  position:relative;padding-left:1rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:.32rem;border-radius:4px;background:var(--accent);
+}
+.section-head p{color:var(--ink-soft);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand);
+  text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;text-align:center;box-shadow:var(--shadow);
+  transition:.25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b9d6e4}
+.stat b{display:block;font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* Filter bar */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#b9d6e4}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(10,81,109,.85);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;margin:0 0 .5rem;line-height:1.45}
+.card-body p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:#6b7b8c;margin-bottom:.7rem}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.8rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:#eef6fa}
+.act.liked{background:#fdece4;border-color:#e8a884;color:#b4521e}
+.act.saved{background:#e7f3fa;border-color:#8dc0d8;color:var(--brand-deep)}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.split-text h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:.2rem 0 .9rem;line-height:1.35}
+.split-text p{color:var(--ink-soft);margin:0 0 1rem}
+.ticks{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.55rem}
+.ticks li{position:relative;padding-left:1.6rem;font-size:.92rem;color:var(--ink-soft)}
+.ticks li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* Timeline / guide */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:.25s;
+}
+.step:hover{transform:translateY(-4px);border-color:#b9d6e4;box-shadow:var(--shadow-lg)}
+.step b{
+  display:inline-flex;width:2.1rem;height:2.1rem;align-items:center;justify-content:center;
+  border-radius:50%;background:var(--accent-soft);color:#b4521e;margin-bottom:.7rem;font-size:.95rem;
+}
+.step h3{font-size:1.02rem;margin:0 0 .45rem}
+.step p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8fb}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;font-size:.9rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+
+/* Newsletter / contact band */
+.band{
+  background:linear-gradient(120deg,#0a516d,#127c9d);color:#eaf5fa;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;
+  gap:2rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.band h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.8vw,1.85rem)}
+.band p{color:#cde6ef;margin:0;font-size:.95rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1;min-width:12rem;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);
+  color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;
+}
+.form-row input::placeholder{color:#bcdce7}
+.form-row input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.form-row button{
+  background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.7rem 1.4rem;
+  font-weight:700;cursor:pointer;font-size:.92rem;transition:.2s;
+}
+.form-row button:hover{background:#d5682c}
+.form-note{font-size:.78rem;color:#a9cfdd;margin-top:.6rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#18202c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,25,40,.6);display:none;align-items:center;
+  justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:30rem;width:100%;
+  box-shadow:var(--shadow-lg);position:relative;
+}
+.modal h3{margin:0 0 .7rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.8rem;border:0;background:#f0f5f9;width:2rem;height:2rem;
+  border-radius:50%;cursor:pointer;font-size:1.05rem;color:var(--ink-soft);
+}
+.modal-close:hover{background:#e2ecf2}
+.modal ul{padding-left:1.1rem;font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* Footer */
+.site-footer{background:#101c26;color:#b8c9d4;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem;color:#93a8b6}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer li a{color:#b8c9d4;font-size:.86rem}
+.site-footer li a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid #22323e;margin-top:2rem;padding-top:1.1rem;
+  font-size:.8rem;color:#7e94a3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Empty state */
+.empty{display:none;text-align:center;color:var(--ink-soft);font-size:.92rem;padding:1.6rem 0}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;order:4;flex-direction:column;align-items:stretch;
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:.5rem;
+    box-shadow:var(--shadow);margin-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .search-wrap{order:3;width:100%;margin-top:.6rem}
+  .search-wrap input{flex:1;min-width:0}
+  .logo{margin-right:auto}
+  .split{grid-template-columns:1fr}
+  .split-text{order:2}
+  .cards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .hero{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小远vlog 首页"><span class="dot" aria-hidden="true"></span>小远<em>vlog</em></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#works" class="active">影像精选</a>
+      <a href="#about">创作故事</a>
+      <a href="#equipment">设备与技巧</a>
+      <a href="#spots">城市漫游</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="搜索选题、城市或美食…" aria-label="搜索小远vlog内容">
+      <button id="searchBtn" type="button">搜索</button>
+      <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Xiaoyuan Vlog · 城市生活影像</span>
+        <h1>小远vlog：把城市日常拍成有温度的故事
+          <small>街巷漫游 · 美食探店 · 短途旅行 · 器材实测</small>
+        </h1>
+        <p>小远vlog 持续记录一座城市的清晨与夜色，用轻量设备、真实动线和克制的剪辑，把通勤路上的烟火气、老店里的招牌味道、周末两小时可达的旅行目的地，整理成可复看、可跟随的生活影像。这里既有成片背后的取舍，也有普通人照做就能用的拍摄方法。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看影像精选</a>
+          <a class="btn btn-ghost" href="#about">了解创作故事</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="小远vlog手持相机记录城市街景的日常拍摄画面" loading="lazy">
+        <figcaption>小远vlog 的城市漫游记录：从街角早餐铺出发，走到黄昏的江边。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="stats" aria-labelledby="statsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">数据概览</span>
+        <h2 id="statsTitle">小远vlog 的创作节奏与更新频率</h2>
+        <p>稳定更新是生活影像被看见的基础。小远vlog 以每周一到两支的节奏发布，城市系列与美食系列交替更新，近一年累计更新两百余支成片，覆盖三十多个街区与十二座周边城市。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>236</b><span>支已发布成片</span></div>
+        <div class="stat"><b>38</b><span>个街区深度记录</span></div>
+        <div class="stat"><b>12</b><span>座短途旅行目的地</span></div>
+        <div class="stat"><b>1.4万</b><span>分钟素材整理经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">影像精选</span>
+        <h2 id="worksTitle">小远vlog 近期影像与选题合集</h2>
+        <p>下方内容按拍摄场景分成五个方向，点击分类可以快速筛选。每一支片子都保留了完整的行进路线与拍摄笔记，方便你按图索骥，也能直接作为自己的创作参考。</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="影像分类筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="city" role="tab" aria-selected="false">街巷漫游</button>
+        <button class="chip" data-filter="food" role="tab" aria-selected="false">美食探店</button>
+        <button class="chip" data-filter="travel" role="tab" aria-selected="false">短途旅行</button>
+        <button class="chip" data-filter="life" role="tab" aria-selected="false">生活好物</button>
+      </div>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="city" data-keywords="清晨 老街 骑行 通勤">
+          <div class="card-media">
+            <span class="card-tag">街巷漫游</span>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="清晨老街骑行镜头，小远vlog记录城市苏醒的过程" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>清晨六点，骑过三公里老街</h3>
+            <div class="card-meta"><span>城市系列</span><span>·</span><span>12 分钟</span></div>
+            <p>从菜市场口的蒸汽开始，沿着旧骑楼一路向东。小远vlog用一辆折叠车和一枚定焦镜头，拍下城市苏醒时的层次感，也验证了手持骑行镜头的稳定方案。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="128">♥ 点赞 <span>128</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="早餐 面馆 老字号 探店">
+          <div class="card-media">
+            <span class="card-tag">美食探店</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="小远vlog美食探店拍摄的面馆早餐特写" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>排队四十分钟的那碗汤面</h3>
+            <div class="card-meta"><span>美食系列</span><span>·</span><span>9 分钟</span></div>
+            <p>小远vlog把镜头放低到桌面高度，记录汤面端上来的那三秒。除了味道，片子更想讲清楚一家老店如何在巷子里留住三十年的熟客。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="206">♥ 点赞 <span>206</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keywords="短途旅行 江边 日落 两小时">
+          <div class="card-media">
+            <span class="card-tag">短途旅行</span>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="周末短途旅行目的地的山景与黄昏光线，小远vlog旅行记录" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>两小时车程，换一场江边日落</h3>
+            <div class="card-meta"><span>旅行系列</span><span>·</span><span>15 分钟</span></div>
+            <p>不做攻略堆砌，小远vlog只记录一趟周末短途旅行真实的时间表：出发、抵达、找吃的、等日落，以及返程时带回来的那点松弛感。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="173">♥ 点赞 <span>173</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="好物 桌面 收纳 生活">
+          <div class="card-media">
+            <span class="card-tag">生活好物</span>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" alt="小远vlog生活好物主题的桌面收纳与工作场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>拍摄桌面的第三种整理方式</h3>
+            <div class="card-meta"><span>好物系列</span><span>·</span><span>8 分钟</span></div>
+            <p>从素材硬盘到备用电池，小远vlog把每天都会用到的物件重新排布了一遍，给出了一套能在十秒内完成取放的桌面方案。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="94">♥ 点赞 <span>94</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="夜景 天桥 车流 城市">
+          <div class="card-media">
+            <span class="card-tag">街巷漫游</span>
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="夜晚城市天桥车流长曝光画面，小远vlog城市夜景记录" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>天桥上的十分钟，城市在流动</h3>
+            <div class="card-meta"><span>城市系列</span><span>·</span><span>7 分钟</span></div>
+            <p>小远vlog在一座天桥上站了四十分钟，等车流形成稳定的光带。慢门之外，更想留下的是下班人群经过时那种安静而坚定的节奏。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="151">♥ 点赞 <span>151</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food" data-keywords="夜市 夜市小吃 摊位 烟火气">
+          <div class="card-media">
+            <span class="card-tag">美食探店</span>
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80" alt="夜市摊位与热气腾腾的小吃，小远vlog美食探店现场" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>夜市收摊前的最后一小时</h3>
+            <div class="card-meta"><span>美食系列</span><span>·</span><span>11 分钟</span></div>
+            <p>人潮散去之后，摊主开始收拾锅具、算当天的账。小远vlog不太拍热闹，反而把镜头对准收摊时的对话，那里的城市更真实。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="187">♥ 点赞 <span>187</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keywords="自驾 山路 露营 短途">
+          <div class="card-media">
+            <span class="card-tag">短途旅行</span>
+            <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=800&q=80" alt="小远vlog短途自驾旅行途中的山路与露营装备" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一条山路，两个转弯之后的世界</h3>
+            <div class="card-meta"><span>旅行系列</span><span>·</span><span>13 分钟</span></div>
+            <p>这趟短途旅行只带了一个背包和一块备用电池。小远vlog记录了从城市快速路进入山路的心理变化，以及一句很实用的经验：风景总在第二个转弯之后。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="132">♥ 点赞 <span>132</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="life" data-keywords="剪辑 效率 流程 器材">
+          <div class="card-media">
+            <span class="card-tag">生活好物</span>
+            <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80" alt="小远vlog剪辑工作台与移动设备，记录日常影像后期流程" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一次出行的素材，如何在一晚上剪完</h3>
+            <div class="card-meta"><span>好物系列</span><span>·</span><span>10 分钟</span></div>
+            <p>小远vlog公开了自己的剪辑顺序：先定情绪点，再搭时间线，最后补细节。这套流程能把素材量压缩到原来的三分之一，效率提升非常明显。</p>
+            <div class="card-actions">
+              <button class="act like-btn" type="button" data-n="119">♥ 点赞 <span>119</span></button>
+              <button class="act save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的内容，换个关键词试试，比如“老街”“露营”“面馆”。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="小远vlog创作者在户外整理拍摄设备的创作故事画面" loading="lazy">
+      <div class="split-text">
+        <span class="eyebrow">创作故事</span>
+        <h2 id="aboutTitle">小远vlog 为什么坚持用真实动线讲城市</h2>
+        <p>小远vlog起步于一次很普通的通勤记录。那时候只想把每天路过的街口、早餐摊和天桥存下来，后来发现，当镜头保持克制、不刻意设计情节时，观众反而更容易代入。于是拍摄方式固定了下来：一条真实的路线，一个明确的时间段，一次不返工的记录。</p>
+        <p>与小远vlog合作的创作者常问素材怎么取舍。我的答案通常很朴素——画面里要能看出你自己走过、等过、停留过。节奏可以快，但每一段都应该有理由存在，这也是小远vlog愿意花时间反复回看素材的原因。</p>
+        <ul class="ticks">
+          <li>坚持以真实路线组织叙事，不摆拍、不堆砌转场</li>
+          <li>每支成片附带路线落点与拍摄时间建议</li>
+          <li>分享的器材方案以轻量、可手持为第一原则</li>
+          <li>鼓励普通观众用手机记录自己的日常影像</li>
+        </ul>
+        <button class="btn btn-primary" id="openAuthor" type="button">查看创作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="equipment" aria-labelledby="equipTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">设备与技巧</span>
+        <h2 id="equipTitle">小远vlog 的轻量拍摄方案与实操建议</h2>
+        <p>器材并不是成片质量的唯一变量，但合适的组合能显著降低拍摄时的犹豫成本。下面是小远vlog在实际项目中反复验证的四条经验，覆盖录制、收音、稳定和后期四个环节。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>01</b>
+          <h3>轻量化主机优先</h3>
+          <p>一支轻便机身搭配两枚定焦镜头，大多数城市漫游场景就足够了。小远vlog更愿意把重量留给稳定器和水，而不是塞满一整个背包。</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <h3>收音决定质感</h3>
+          <p>环境声比人声更能带出场景。可拆卸麦克风加一段录制的环境底噪，能让探店和旅行段落区别开来，这也是小远vlog剪辑时最先处理的轨道。</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <h3>用脚步做稳定器</h3>
+          <p>慢走、屈膝、脚跟先落地，配合广角与轻微裁切，就能得到干净的移动画面。小远vlog把稳定器留给夜间和跟拍段落，白天更多依赖身体控制。</p>
+        </div>
+        <div class="step">
+          <b>04</b>
+          <h3>剪出呼吸感</h3>
+          <p>每两到三分钟留一个两秒的空白镜头，让观众消化信息。小远vlog的习惯是先剪掉所有过渡素材，再判断哪一段必须留下。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="spots" aria-labelledby="spotsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">城市漫游</span>
+        <h2 id="spotsTitle">小远vlog 推荐的三类可拍场景</h2>
+        <p>如果你也想开始一支自己的城市生活视频，可以从小远vlog常用的三类场景入手。它们的共同点是：路线明确、可预期光线、不需要复杂设备。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="小远vlog推荐的老城区街道场景，适合城市生活记录拍摄" loading="lazy"></div>
+          <div class="card-body">
+            <h3>清晨的老城区街道</h3>
+            <p>六点半到八点之间的旧街，光线柔和、行人稀少，早餐铺刚开始营业。小远vlog常常在这里完成片头与环境段，画面信息密度高，也让随后的人间烟火自然过渡。拍摄时注意避开直射逆光，把镜头高度降到胸口位置更接近人的观察视角。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="小远vlog美食探店的室内餐桌与灯光场景" loading="lazy"></div>
+          <div class="card-body">
+            <h3>有自然光的社区餐馆</h3>
+            <p>靠窗位置加一盏暖色顶灯，就能拍出食物质感。小远vlog探店时通常先点一道具有动作性的菜，比如上汤、切面、出锅，用声音和蒸汽建立临场感，再补全景交代环境和老板的操作动线。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80" alt="小远vlog短途旅行中的水岸与日落光线" loading="lazy"></div>
+          <div class="card-body">
+            <h3>水岸与城市边缘的过渡带</h3>
+            <p>堤岸、桥下、旧码头这类空间，天然具有远景和纵深。小远vlog在这里寻找一天中最后三十秒的暖光，用一个固定机位拍摄人和景物的相对位置变化，收尾时几乎不用额外解说，画面足够说话。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于小远vlog 的提问与回答</h2>
+        <p>以下问题整理自小远vlog的留言与私信，内容涉及选题、器材、合作和观看方式。点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小远vlog 的内容多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a">常态更新频率为每周一到两支，城市系列通常安排在工作日发布，旅行与美食系列放在周末。遇到季节性或城市节点内容时，小远vlog会提前在主页公布拍摄计划。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手用手机能拍出类似的城市生活影像吗？<span class="plus">+</span></button>
+          <div class="faq-a">完全可以。小远vlog认为关键是路线和节奏，而不是设备参数。建议先用手机固定拍摄三段：环境开场、人物行动、一个细节特写，再按时间顺序拼起来，就能得到一支完整的小短片。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何获取小远vlog 的拍摄路线与灵感建议？<span class="plus">+</span></button>
+          <div class="faq-a">在下方订阅栏留下邮箱，即可收到每月一封的选题简报，内容包括当月推荐街区、光线时间表和器材搭配清单。已有的路线信息也会在小远vlog的影像卡片中同步标注。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小远vlog 是否接受品牌合作与内容共创？<span class="plus">+</span></button>
+          <div class="faq-a">接受。合作方向以拍摄器材、城市文旅、餐饮体验和生活好物为主，合作内容需要符合真实的拍摄动线，小远vlog不会为产品单独设计不存在的使用场景。可以通过页面底部的联系方式提交合作需求。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么成片里经常出现很长的空镜？<span class="plus">+</span></button>
+          <div class="faq-a">空镜是小远vlog留给观众的停顿。城市和街道本身有信息量，让画面多停两秒，观众更容易感受到现场的温度，也为下一段内容建立对比。这些镜头通常出现在转场和结尾前。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="band">
+        <div>
+          <span class="eyebrow" style="color:#ffd9c2">订阅简报</span>
+          <h2 id="subTitle">加入小远vlog 的月度选题简报</h2>
+          <p>每月一封，包含推荐街区、日出日落时间与一支可复用的拍摄方案。不打扰，随时可以退订。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-note">提交即表示同意接收小远vlog的月度简报，我们不会向第三方共享你的邮箱。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>小远vlog</h4>
+        <p>小远vlog是一个以城市生活影像为核心的创作品牌，持续记录街区漫游、美食探店与短途旅行，分享可复用的拍摄经验。</p>
+        <p>让普通的一天，也值得被认真记录一次。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#works">影像精选</a></li>
+          <li><a href="#about">创作故事</a></li>
+          <li><a href="#equipment">设备与技巧</a></li>
+          <li><a href="#spots">城市漫游</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容系列</h4>
+        <ul>
+          <li><a href="#works">街巷漫游</a></li>
+          <li><a href="#works">美食探店</a></li>
+          <li><a href="#works">短途旅行</a></li>
+          <li><a href="#works">生活好物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li><a href="#faq">合作说明</a></li>
+          <li><a href="#subscribe">订阅简报</a></li>
+          <li><a href="mailto:hello@xiaoyuanvlog.cn">hello@xiaoyuanvlog.cn</a></li>
+          <li><button class="act" id="copyLink" type="button">复制当前链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小远vlog · 城市生活影像记录</span>
+      <span>本页内容仅供影像创作交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">✕</button>
+    <h3 id="authorTitle">小远vlog 创作者信息</h3>
+    <p>小远vlog由一位长期记录城市日常的独立创作者运营，现居华东地区，习惯在清晨和黄昏完成主要拍摄。内容方向聚焦街巷漫游、美食探店与短途旅行。</p>
+    <ul>
+      <li>创作年限：六年城市影像记录经验</li>
+      <li>常用设备：轻量化微单、手持稳定器、领夹麦克风</li>
+      <li>更新节奏：每周一到两支，季度专题加更</li>
+      <li>擅长方向：真实动线叙事、环境收音、移动镜头控制</li>
+    </ul>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小远vlog",
+  "url":"https://www.xiaoyuanvlog.cn/",
+  "inLanguage":"zh-CN",
+  "description":"小远vlog专注城市日常与短途旅行影像记录，分享美食探店、街巷漫游与生活好物，提供真实拍摄经验、设备建议和选题灵感。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xiaoyuanvlog.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"小远vlog",
+    "email":"hello@xiaoyuanvlog.cn"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function highlight(){
+    var pos=window.scrollY+140;
+    var cur=0;
+    sections.forEach(function(sec,i){
+      if(sec && sec.offsetTop<=pos) cur=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===cur);});
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* 分类筛选 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState=document.getElementById('emptyState');
+  function applyFilter(cat){
+    var visible=0;
+    cards.forEach(function(card){
+      var match=(cat==='all'||card.dataset.cat===cat);
+      card.style.display=match?'':'none';
+      if(match) visible++;
+    });
+    emptyState.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput=document.getElementById('searchInput');
+  var searchHint=document.getElementById('searchHint');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    if(!q){
+      applyFilter('all');
+      searchHint.textContent='请输入关键词，例如“老街”“面馆”“露营”“剪辑”。';
+      searchHint.classList.add('show');
+      setTimeout(function(){searchHint.classList.remove('show');},2600);
+      return;
+    }
+    var count=0;
+    cards.forEach(function(card){
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var match=text.indexOf(q)>-1;
+      card.style.display=match?'':'none';
+      if(match) count++;
+    });
+    emptyState.style.display=count?'none':'block';
+    searchHint.textContent=count?('找到 '+count+' 条与“'+searchInput.value.trim()+'”相关的内容。'):('没有匹配“'+searchInput.value.trim()+'”的内容，试试更短的关键词。');
+    searchHint.classList.add('show');
+    setTimeout(function(){searchHint.classList.remove('show');},3000);
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var span=likeBtn.querySelector('span');
+      var base=parseInt(likeBtn.dataset.n,10);
+      var liked=likeBtn.classList.toggle('liked');
+      span.textContent=liked?String(base+1):String(base);
+      showToast(liked?'已点赞，感谢支持小远vlog':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已收藏到「小远vlog片单」':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorModal=document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click',function(){
+    authorModal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  });
+  function closeModal(){authorModal.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  authorModal.addEventListener('click',function(e){if(e.target===authorModal)closeModal();});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&authorModal.classList.contains('show'))closeModal();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){showToast('请输入有效的邮箱地址');document.getElementById('subEmail').focus();return;}
+    showToast('订阅成功，下一期小远vlog简报将发送至 '+email);
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                                                                </html>
